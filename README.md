@@ -39,11 +39,13 @@
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
 ## OUTPUT:
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9e935ba5-89fb-42fc-9372-2dece056e9fb" />
+<img width="1060" height="587" alt="{1140B726-79F9-41F8-A55F-F74DDA0BE510}" src="https://github.com/user-attachments/assets/a08ac3b6-6d59-4c58-a1ea-06c6fc13e9bd" />
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/97d39833-8b22-4c82-b712-9997ec6a74be" />
-
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/312018a2-94aa-4741-938f-b251c6d1caf2" />
+<img width="1031" height="578" alt="{E7CF3500-3B25-4E53-914D-84552C8D7BA2}" src="https://github.com/user-attachments/assets/e9048fdb-79a4-43d7-90a2-bba929df6394" />
+<img width="1049" height="583" alt="{7F5FB3A2-BB50-4B95-8590-58255C81A79C}" src="https://github.com/user-attachments/assets/fc0cd02e-e68b-4f49-97b5-a2dc11d8183a" />
+<img width="1060" height="582" alt="{772AB180-7641-4CB5-96BD-71A6CDF2EDDE}" src="https://github.com/user-attachments/assets/6d97e6bd-9e75-4cd8-8690-cbf2a20f9ad1" />
+<img width="1100" height="620" alt="{DB6A356B-53D8-443C-9B3B-3E91EE42F8A7}" src="https://github.com/user-attachments/assets/b7abd883-4e2e-44b4-9d4b-225a2e505c15" />
+<img width="1067" height="632" alt="{91F34AF4-8307-4F9C-8F19-09FF764C585B}" src="https://github.com/user-attachments/assets/6790d899-8a1e-4899-a07b-e177666b2314" />
 
 
 ### Name:SUBIKSHA M.N
